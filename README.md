@@ -32,7 +32,7 @@ https://makayla-cory.party
 ### Epic Events Entertainment — Website & Booking Automation
 Built and maintain a live website for my mobile DJ business. Set up an automated booking workflow using Google Forms, Sheets, and Apps Script to log inquiries and send email alerts. Added a JavaScript chat widget to collect event details.
 
----
+https://epiceventdj.com/ 
 
 ### ITSIM – IT Help Desk Simulator
 Unity-based training simulator that recreates real Tier-1 help desk workflows including:
